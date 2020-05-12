@@ -33,7 +33,7 @@ public function test_it_creates_a_user()
 }
 ```
 
-1. We no longer care about the implementation details of `UserCreator`, only the contract of the `create` method aka its input and output. We only care that the user is created in the database, regardless of *how* the method does it.
+1. We no longer care about the implementation details of `UserCreator`, only the contract of the `create` method aka its input and output. We only care that the user is created in the database, not *how* the method does it.
 2. We're now testing the real behaviour between `UserService` and `UserRepository`. If the test passes, we can be confident it will work in production.
 3. It's got a clear assertion, so it's now more obvious what the test is doing.
 4. There's little to no setup code.
